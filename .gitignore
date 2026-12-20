@@ -1,0 +1,33 @@
+# Dependencies (recreated by `npm install`)
+node_modules/
+
+# Next.js build output (recreated by `npm run build`)
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+
+# Environment variables: secrets never go in git (the template is kept)
+.env*
+!.env.example
+
+# Deployment platform
+.vercel/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# All Markdown files
+*.md
+!README.md
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
